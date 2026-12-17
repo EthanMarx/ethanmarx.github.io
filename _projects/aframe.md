@@ -9,4 +9,4 @@ category: Research
 
 Detecting compact binary mergers from gravitational wave strain data using neural networks. 
 
-Source code is publicly available on [github](https://github.com/ml4gw/aframe)
+Source code is publicly available on [GitHub](https://github.com/ml4gw/aframe)
