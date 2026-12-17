@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-[Defended my PhD](https://lnkd.in/p/gahvdwgN)!
+[Defended my PhD](https://lnkd.in/p/gahvdwgN)

@@ -199,6 +199,7 @@ ul.task-list input[type="checkbox"] {
     margin-bottom: 5px;
     margin-top: 5px;
     font-family: monospace;
+    text-align: center;
 
     p {
       display: inline-block;
@@ -675,6 +676,13 @@ footer.sticky-bottom {
   .card {
     img {
       width: 100%;
+    }
+
+    // Crop thumbnails so the cards are roughly square
+    .card-img-top {
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      object-position: top;
     }
   }
 

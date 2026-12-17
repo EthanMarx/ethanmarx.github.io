@@ -2,7 +2,7 @@
 layout: page
 title: AMPLFI 
 description: Parameter Estimation of Gravitational Wave Sources with Likelihood Free Inference 
-img: assets/img/publication_preview/amplfi.jpg
+img: assets/img/amplfi_logo.png
 importance: 2
 category: Research
 ---
