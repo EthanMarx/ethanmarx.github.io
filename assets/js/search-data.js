@@ -35,7 +35,13 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/deploy/";
-            },},{id: "projects-aframe",
+            },},{id: "news-defended-my-phd",
+          title: 'Defended my PhD!',
+          description: "",
+          section: "News",},{id: "news-joined-meta-as-a-machine-learning-research-scientist",
+          title: 'Joined Meta as a Machine Learning Research Scientist!',
+          description: "",
+          section: "News",},{id: "projects-aframe",
           title: 'Aframe',
           description: "Detecting Gravitational Waves with Machine Learning",
           section: "Projects",handler: () => {
