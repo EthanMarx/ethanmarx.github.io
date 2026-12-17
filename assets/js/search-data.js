@@ -36,10 +36,10 @@ ninja.data = [{
           section: "News",handler: () => {
               window.location.href = "/news/deploy/";
             },},{id: "news-defended-my-phd",
-          title: 'Defended my PhD!',
+          title: 'Defended my PhD',
           description: "",
           section: "News",},{id: "news-joined-meta-as-a-machine-learning-research-scientist",
-          title: 'Joined Meta as a Machine Learning Research Scientist!',
+          title: 'Joined Meta as a Machine Learning Research Scientist',
           description: "",
           section: "News",},{id: "projects-aframe",
           title: 'Aframe',
@@ -77,7 +77,7 @@ ninja.data = [{
         title: 'Google Scholar',
         section: 'Socials',
         handler: () => {
-          window.open("https://scholar.google.com/citations?user=qc6CJjYAAAAJ", "_blank");
+          window.open("https://scholar.google.com/citations?user=uCkK2FAAAAAJ", "_blank");
         },
       },{
       id: 'light-theme',
